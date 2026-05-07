@@ -1,0 +1,25 @@
+# Requirements for YOLO Nuts Counting Project
+# Install these packages using: pip install -r requirements.txt
+
+# YOLO Object Detection Framework
+ultralytics>=8.0.0
+
+# Dataset Management
+roboflow>=1.1.0
+kagglehub>=0.1.0
+
+# Data Processing
+numpy>=1.21.0
+PyYAML>=6.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Image Processing
+Pillow>=9.0.0
+opencv-python>=4.5.0
+
+# Jupyter Support
+ipykernel>=6.0.0
+jupyter>=1.0.0
+ipython>=8.0.0
